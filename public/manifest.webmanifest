@@ -1,0 +1,20 @@
+{
+  "name": "2D Game Base",
+  "short_name": "GameBase",
+  "description": "A best-in-class TypeScript boilerplate for shipping high-quality 2D HTML5 games. PixiJS, Rapier, Howler, tween.js.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
