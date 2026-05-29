@@ -215,7 +215,7 @@ Open [http://localhost:5173](http://localhost:5173) to view your game. Press `Ct
 
 #### Step 3: Deploy to Vercel
 
-[![Deploy with Vercel](https://img.shields.io/badge/Deploy_with_Vercel-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/new/clone?demo-title=2D%20Game%20Base&demo-description=A%20best-in-class%20TypeScript%20boilerplate%20for%20shipping%20high-quality%202D%20HTML5%20games%20built%20on%20PixiJS%2C%20Rapier%2C%20Howler%2C%20and%20tween.js.&demo-url=https%3A%2F%2F2d-game-base.vercel.app&demo-image=https%3A%2F%2F2d-game-base.vercel.app%2Fscreenshot.jpg&from=templates&project-name=2d-game-base&repository-name=2d-game-base&repository-url=https%3A%2F%2Fgithub.com%2Fgallop-software%2F2d-game-base)
+[![Deploy with Vercel](https://img.shields.io/badge/Deploy_with_Vercel-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/new/clone?demo-title=2D%20Game%20Base&demo-description=A%20best-in-class%20TypeScript%20boilerplate%20for%20shipping%20high-quality%202D%20HTML5%20games%20built%20on%20PixiJS%2C%20Rapier%2C%20Howler%2C%20and%20tween.js.&demo-url=https%3A%2F%2F2d-game-base.gallop.software&demo-image=https%3A%2F%2F2d-game-base.gallop.software%2Fscreenshot.jpg&from=templates&project-name=2d-game-base&repository-name=2d-game-base&repository-url=https%3A%2F%2Fgithub.com%2Fgallop-software%2F2d-game-base)
 
 Select your repository, and Vercel will automatically deploy whenever you push changes.
 
