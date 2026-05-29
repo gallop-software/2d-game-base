@@ -10,6 +10,22 @@
 type KeyHandler = () => void;
 
 export class InputManager {
+  /**
+   * Movement keys the game always consumes. Combined with any key that has an
+   * active onPress handler, these get preventDefault()'d on keydown so the
+   * browser doesn't scroll the page (Arrow keys + Space) while playing.
+   */
+  private static readonly MOVE_KEYS = new Set([
+    'ArrowUp',
+    'ArrowDown',
+    'ArrowLeft',
+    'ArrowRight',
+    'KeyW',
+    'KeyA',
+    'KeyS',
+    'KeyD',
+  ]);
+
   private down = new Set<string>();
   private justPressed = new Set<string>();
   private pressHandlers = new Map<string, KeyHandler[]>();
@@ -66,7 +82,18 @@ export class InputManager {
     this.canvas.removeEventListener('pointerleave', this.onPointerUp);
   }
 
+  /** Keys the game owns: movement, plus any with an active onPress handler. */
+  private consumes(code: string): boolean {
+    return (
+      InputManager.MOVE_KEYS.has(code) ||
+      (this.pressHandlers.get(code)?.length ?? 0) > 0
+    );
+  }
+
   private onKeyDown = (e: KeyboardEvent): void => {
+    // Stop the browser scrolling the page on Arrow keys / Space. Done before
+    // the dedupe return below so held-key repeats are suppressed too.
+    if (this.consumes(e.code)) e.preventDefault();
     if (this.down.has(e.code)) return;
     this.down.add(e.code);
     this.justPressed.add(e.code);
