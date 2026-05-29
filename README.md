@@ -4,8 +4,7 @@
 
 A best-in-class TypeScript boilerplate for shipping high-quality 2D HTML5 games — built on PixiJS, Rapier physics, Howler audio, and tween.js — so you can build at the speed of thought with AI, ship a polished game, and rank #1 on Google.
 
-**⚡ Demo:** [2d-game-base.vercel.app](https://2d-game-base.vercel.app)
-**🌐 Pro Demo:** [2d-game-base.gallop.software](https://2d-game-base.gallop.software)
+**⚡ Demo:** [2d-game-base.gallop.software](https://2d-game-base.gallop.software)
 **🎨 Template:** [gallop.software/templates](https://gallop.software/templates)
 **📦 Repository:** [github.com/gallop-software/2d-game-base](https://github.com/gallop-software/2d-game-base)
 **🏷️ Category:** 2D Game Boilerplate
