@@ -335,9 +335,9 @@ The [team](https://webplant.media) behind Gallop has decades of combined experie
 Every dependency is battle-tested in production and chosen for stability, performance, and long-term maintainability.
 
 - **PixiJS** `8.5.1` — WebGL/WebGPU 2D renderer with native high-DPI support
-- **Rapier 2D** (`@dimforge/rapier2d-compat`) `0.14.0` — Rust → WASM physics engine
+- **Rapier 2D** `0.14.0` — Rust → WASM physics engine (`@dimforge/rapier2d-compat`)
 - **Howler.js** `2.2.4` — Web Audio with HTML5 fallback, sprite slicing, master volume/mute
-- **tween.js** (`@tweenjs/tween.js`) `25.0.0` — Lightweight animation library
+- **tween.js** `25.0.0` — Lightweight animation library (`@tweenjs/tween.js`)
 
 ### Build & Tooling
 
