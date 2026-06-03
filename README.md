@@ -6,7 +6,7 @@ A best-in-class TypeScript boilerplate for shipping high-quality 2D HTML5 games 
 
 **⚡ Demo:** [2d-game-base.gallop.software](https://2d-game-base.gallop.software)
 **🎨 Template:** [gallop.software/templates](https://gallop.software/templates)
-**📦 Repository:** [github.com/gallop-software/2d-game-base](https://github.com/gallop-software/2d-game-base)
+**📦 Repository:** [github.com/gallop-software/2d-game-base](https://github.com/gallop-software/2d-game-base-pro)
 **🏷️ Category:** 2D Game Boilerplate
 
 ---
@@ -44,17 +44,17 @@ New to this? No problem. You'll have AI guiding you the entire way. Choose your 
 
 We recommend the **Gallop AI Editor** for the best experience with Gallop templates — whether you're a beginner or an advanced game developer who wants AI-assisted iteration. It was purpose-built for this workflow and requires zero configuration. VS Code is also a fine choice if you prefer to work without AI assistance.
 
-| | Gallop AI Editor | VS Code |
-|---|---|---|
-| **Best for** | Non-programmers, junior programmers, advanced programmers | Advanced programmers |
-| **AI built in** | Yes — Claude AI ready to go | No (optional extensions available) |
-| **AI setup requirement** | Enter Claude API keys | Install extensions manually |
-| **Template browser** | Built-in marketplace | Download ZIP from GitHub |
-| **Media manager** | Built-in Studio with CDN sync | Manual file management |
-| **Font manager** | Built-in Studio with WOFF2 font generation | No support |
-| **SEO Audit** | Analyze SEO & Structured Data | No support |
-| **Git** | Better Git UI with modal diff viewer | Default Git UI |
-| **Node.js** | Built-in installer and version manager | Install Node.js separately |
+|                          | Gallop AI Editor                                          | VS Code                            |
+| ------------------------ | --------------------------------------------------------- | ---------------------------------- |
+| **Best for**             | Non-programmers, junior programmers, advanced programmers | Advanced programmers               |
+| **AI built in**          | Yes — Claude AI ready to go                               | No (optional extensions available) |
+| **AI setup requirement** | Enter Claude API keys                                     | Install extensions manually        |
+| **Template browser**     | Built-in marketplace                                      | Download ZIP from GitHub           |
+| **Media manager**        | Built-in Studio with CDN sync                             | Manual file management             |
+| **Font manager**         | Built-in Studio with WOFF2 font generation                | No support                         |
+| **SEO Audit**            | Analyze SEO & Structured Data                             | No support                         |
+| **Git**                  | Better Git UI with modal diff viewer                      | Default Git UI                     |
+| **Node.js**              | Built-in installer and version manager                    | Install Node.js separately         |
 
 ---
 
