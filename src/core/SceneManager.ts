@@ -43,7 +43,14 @@ export class SceneManager {
     this.current = next;
 
     await next.enter(data);
-    next.resize(this.game.width, this.game.height);
+
+    // enter() may itself have switched scenes (e.g. PreloadScene finishes by
+    // switching to MenuScene), which destroys `next`. Resizing a destroyed
+    // scene would draw on null Graphics contexts, so only resize if it's
+    // still the active scene.
+    if (this.current === next) {
+      next.resize(this.game.width, this.game.height);
+    }
   }
 
   update(deltaSeconds: number): void {
