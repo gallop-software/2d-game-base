@@ -357,7 +357,7 @@ Tools for building and developing the game:
 - **Documentation:** [gallop.software](https://gallop.software)
 - **Issues:** [GitHub Issues](https://github.com/gallop-software/2d-game-base/issues)
 - **Slack:** [Join Community](https://join.slack.com/t/gallop-software/shared_invite/zt-358q3rdrp-H6kKvKzpR2qgB5xJviAOcw)
-- **Professional Services:** [Web Plant Media LLC](https://webplant.media)
+- **Professional Services:** [Web Plant Media, LLC](https://webplant.media)
 
 ---
 
