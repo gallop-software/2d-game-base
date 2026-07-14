@@ -6,7 +6,7 @@ A best-in-class TypeScript boilerplate for shipping high-quality 2D HTML5 games 
 
 **⚡ Demo:** [2d-game-base.gallop.software](https://2d-game-base.gallop.software)
 **🎨 Template:** [gallop.software/templates](https://gallop.software/templates)
-**📦 Repository:** [github.com/gallop-software/2d-game-base-pro](https://github.com/gallop-software/2d-game-base-pro)
+**📦 Repository:** [github.com/gallop-software/2d-game-base](https://github.com/gallop-software/2d-game-base)
 **🏷️ Category:** 2D Game Boilerplate
 
 ---
