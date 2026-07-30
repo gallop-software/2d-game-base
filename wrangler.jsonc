@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "2d-game-base",
+  "compatibility_date": "2026-07-19",
+  // Assets-only Worker: no `main` entry, Cloudflare serves `dist/` directly.
+  // Rename the Worker by changing "name" above — nothing else references it.
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
