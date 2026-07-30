@@ -8,6 +8,14 @@
     "directory": "./dist",
     "not_found_handling": "single-page-application"
   },
+  // Custom domain on the gallop.software zone; Cloudflare creates the DNS record.
+  // Note: declaring routes disables the *.workers.dev URL unless workers_dev is set true.
+  "routes": [
+    {
+      "pattern": "2d-game-base-cloudflare.gallop.software",
+      "custom_domain": true
+    }
+  ],
   "observability": {
     "enabled": true
   }
