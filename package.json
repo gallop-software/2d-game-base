@@ -1,9 +1,10 @@
 {
   "name": "2d-game-base",
   "version": "0.1.6",
+  "license": "MIT",
   "private": true,
   "type": "module",
-  "description": "A best-in-class TypeScript boilerplate for shipping high-quality 2D HTML5 games. Built on PixiJS v8, Rapier physics, Howler audio, and tween.js.",
+  "description": "A TypeScript starter for 2D browser games. Built on PixiJS v8, Rapier physics, Howler audio, and tween.js.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

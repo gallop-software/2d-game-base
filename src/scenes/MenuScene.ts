@@ -60,6 +60,11 @@ export class MenuScene extends Scene {
     if (!this.title) return;
     const cx = width / 2;
     const cy = height / 2;
+    // Shrink text that would run off a narrow screen.
+    for (const line of [this.title, this.subtitle, this.hint]) {
+      line.scale.set(1);
+      line.scale.set(Math.min(1, (width - 40) / line.width));
+    }
     this.title.position.set(cx, cy - 110);
     this.subtitle.position.set(cx, cy - 50);
     this.button.position.set(cx, cy + 30);

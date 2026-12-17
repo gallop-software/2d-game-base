@@ -30,12 +30,12 @@ export default defineConfig({
   plugins: [
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'favicon.ico', 'robots.txt', 'og-image.png'],
+      includeAssets: ['favicon.svg', 'robots.txt'],
       manifest: {
         name: '2D Game Base',
         short_name: 'GameBase',
         description:
-          'A best-in-class TypeScript boilerplate for shipping high-quality 2D HTML5 games. PixiJS · Rapier · Howler · tween.js.',
+          'A TypeScript starter for 2D browser games. PixiJS · Rapier · Howler · tween.js.',
         theme_color: '#0f172a',
         background_color: '#0f172a',
         display: 'standalone',

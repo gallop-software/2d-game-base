@@ -50,6 +50,11 @@ export class GameOverScene extends Scene<GameOverData> {
     if (!this.title) return;
     const cx = width / 2;
     const cy = height / 2;
+    // Shrink text that would run off a narrow screen.
+    for (const line of [this.title, this.summary]) {
+      line.scale.set(1);
+      line.scale.set(Math.min(1, (width - 40) / line.width));
+    }
     this.title.position.set(cx, cy - 100);
     this.summary.position.set(cx, cy - 30);
     this.button.position.set(cx, cy + 50);
